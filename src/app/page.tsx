@@ -109,7 +109,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/closeup-shot-exterior-details-modern-grey-car_181624-25312.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/closeup-shot-exterior-details-modern-grey-car_181624-25312.jpg?_wi=1"
       imageAlt="BMW luxury automotive performance vehicle"
       avatars={[
         {
@@ -158,7 +158,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/fast-train_1417-1823.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-shot-exterior-details-modern-grey-car_181624-25312.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-shot-exterior-details-modern-grey-car_181624-25312.jpg?_wi=2",
           imageAlt: "bmw idrive cockpit digital display",
         },
         {
@@ -166,7 +166,7 @@ export default function LandingPage() {
           description: "Pushing the boundaries of electric performance with the BMW i Series.",
           bentoComponent: "reveal-icon",
           icon: Zap,
-          imageSrc: "http://img.b2bpic.net/free-photo/effect-city-lights-night-from-car_23-2149338536.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/effect-city-lights-night-from-car_23-2149338536.jpg?_wi=1",
           imageAlt: "bmw idrive cockpit digital display",
         },
         {
@@ -190,7 +190,7 @@ export default function LandingPage() {
               time: "0.23 Cd",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/black-sedan-wet-highway-rain-rainy-drive_169016-69903.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/black-sedan-wet-highway-rain-rainy-drive_169016-69903.jpg?_wi=1",
           imageAlt: "bmw idrive cockpit digital display",
         },
       ]}
@@ -210,13 +210,13 @@ export default function LandingPage() {
           id: "1",
           name: "3 Series",
           price: "From $44,500",
-          imageSrc: "http://img.b2bpic.net/free-photo/effect-city-lights-night-from-car_23-2149338536.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/effect-city-lights-night-from-car_23-2149338536.jpg?_wi=2",
         },
         {
           id: "2",
           name: "5 Series",
           price: "From $58,900",
-          imageSrc: "http://img.b2bpic.net/free-photo/black-sedan-wet-highway-rain-rainy-drive_169016-69903.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/black-sedan-wet-highway-rain-rainy-drive_169016-69903.jpg?_wi=2",
         },
         {
           id: "3",
